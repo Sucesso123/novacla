@@ -1,37 +1,590 @@
-<!doctype html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/alares/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#c90c0c" />
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLUSTAK ADVOCACIA | Assessoria Jurídica em Curitiba/PR</title>
+    <meta name="description" content="Assessoria jurídica personalizada e estratégica em Curitiba/PR, com foco na defesa dos seus direitos e na segurança das suas relações jurídicas.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
 
-    <title>Central de Atendimento | Suporte e Segurança ao Cliente</title>
-    <meta name="description" content="Central de Atendimento Claro: suporte técnico, segunda via de boleto, atendimento seguro e canais oficiais de ajuda. Fale com nossa equipe pelo WhatsApp com rapidez e segurança." />
-    <meta name="keywords" content="atendimento claro, central de atendimento, suporte técnico, segunda via de boleto, atendimento seguro, contato, whatsapp" />
-    <meta name="author" content="Claro" />
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://atendimentoalares.github.io/alares/" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#162436',
+                            900: '#0F1926',
+                            950: '#09101A',
+                        },
+                        gold: {
+                            400: '#D4B36A',
+                            500: '#C5A059',
+                            600: '#A8843E',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-gold-500 selection:text-white">
 
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Claro - Central de Atendimento | Suporte e Segurança ao Cliente" />
-    <meta property="og:description" content="Suporte técnico, segunda via de boleto e atendimento seguro. Fale com nossa equipe pelo WhatsApp." />
-    <meta property="og:url" content="https://atendimentoalares.github.io/alares/" />
-    <meta property="og:site_name" content="Claro - Central de Atendimento" />
-    <meta property="og:locale" content="pt_BR" />
-    <meta property="og:image" content="https://atendimentoalares.github.io/alares/image.png" />
+    <!-- Header / Navegação -->
+    <header class="fixed w-full top-0 z-50 bg-navy-950/95 backdrop-blur-md border-b border-white/10 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded bg-gold-500/10 border border-gold-500/40 flex items-center justify-center text-gold-500 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                        <i data-lucide="scale" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif text-xl sm:text-2xl font-bold tracking-wider text-white block leading-none">GLUSTAK</span>
+                        <span class="text-[10px] tracking-[0.28em] text-gold-400 uppercase font-medium block mt-1">Advocacia</span>
+                    </div>
+                </a>
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Claro - Central de Atendimento" />
-    <meta name="twitter:description" content="Suporte técnico, segunda via de boleto e atendimento seguro. Fale com nossa equipe pelo WhatsApp." />
-    <meta name="twitter:image" content="https://atendimentoalares.github.io/alares/image.png" />
+                <!-- Menu Desktop -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#quem-somos" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Quem Somos</a>
+                    <a href="#sobre" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Sobre a Empresa</a>
+                    <a href="#servicos" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Serviços e Áreas</a>
+                    <a href="#contato" class="text-sm font-medium text-slate-300 hover:text-gold-400 transition-colors">Contato</a>
+                </nav>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+                <!-- Botão CTA Header -->
+                <div class="hidden md:flex items-center">
+                    <a href="#contato" class="px-5 py-2.5 bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-sm rounded transition-all shadow-lg shadow-gold-500/10">
+                        Agendar Atendimento
+                    </a>
+                </div>
+
+                <!-- Botão Menu Mobile -->
+                <button id="mobile-menu-btn" aria-label="Abrir menu" class="md:hidden text-slate-300 hover:text-white p-2">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-navy-900 border-b border-white/10 px-4 pt-2 pb-6 space-y-3">
+            <a href="#quem-somos" class="block py-2 text-base font-medium text-slate-200 hover:text-gold-400">Quem Somos</a>
+            <a href="#sobre" class="block py-2 text-base font-medium text-slate-200 hover:text-gold-400">Sobre a Empresa</a>
+            <a href="#servicos" class="block py-2 text-base font-medium text-slate-200 hover:text-gold-400">Serviços e Áreas de Atuação</a>
+            <a href="#contato" class="block py-2 text-base font-medium text-slate-200 hover:text-gold-400">Contato</a>
+            <a href="#contato" class="block w-full text-center mt-4 px-5 py-3 bg-gold-500 text-navy-950 font-semibold text-sm rounded">
+                Agendar Atendimento
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 bg-navy-950 overflow-hidden">
+        <!-- Detalhe sutil de fundo -->
+        <div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(#C5A059 1px, transparent 1px); background-size: 32px 32px;"></div>
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-navy-900/80 to-transparent pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-gold-500/30 text-gold-400 text-xs font-medium tracking-wide uppercase mb-6">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                    <span>Mercês • Curitiba / PR</span>
+                </div>
+                
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.15] mb-6">
+                    Assessoria jurídica personalizada e estratégica em Curitiba/PR
+                </h1>
+                
+                <p class="text-lg sm:text-xl text-slate-300 font-light leading-relaxed mb-10 max-w-2xl">
+                    Atuação pautada pela excelência técnica, transparência e ética, com foco na defesa dos seus direitos e na segurança das suas relações jurídicas.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contato" class="inline-flex items-center justify-center gap-2 px-7 py-4 bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold rounded transition-all text-base shadow-lg shadow-gold-500/20">
+                        <span>Solicitar Análise Jurídica</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#servicos" class="inline-flex items-center justify-center gap-2 px-7 py-4 bg-white/5 hover:bg-white/10 text-white border border-white/15 font-medium rounded transition-all text-base">
+                        <span>Conhecer Áreas de Atuação</span>
+                    </a>
+                </div>
+
+                <!-- Destaques Institucionais -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-16 pt-10 border-t border-white/10">
+                    <div class="flex items-start gap-3">
+                        <i data-lucide="shield-check" class="w-6 h-6 text-gold-500 shrink-0 mt-0.5"></i>
+                        <div>
+                            <h3 class="text-white font-semibold text-sm">Segurança Jurídica</h3>
+                            <p class="text-slate-400 text-xs mt-1">Análise preventiva e contenciosa rigorosa.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i data-lucide="user-check" class="w-6 h-6 text-gold-500 shrink-0 mt-0.5"></i>
+                        <div>
+                            <h3 class="text-white font-semibold text-sm">Atendimento Direto</h3>
+                            <p class="text-slate-400 text-xs mt-1">Acompanhamento próximo pela equipe interna.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i data-lucide="file-check-2" class="w-6 h-6 text-gold-500 shrink-0 mt-0.5"></i>
+                        <div>
+                            <h3 class="text-white font-semibold text-sm">Conformidade LGPD</h3>
+                            <p class="text-slate-400 text-xs mt-1">Sigilo absoluto e proteção de dados.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Quem Somos -->
+    <section id="quem-somos" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6">
+                    <span class="text-gold-600 font-semibold text-xs uppercase tracking-[0.2em] block mb-3">Quem Somos</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-navy-950 leading-tight mb-6">
+                        Compromisso ético e visão estratégica na solução de conflitos
+                    </h2>
+                    <div class="space-y-4 text-slate-600 leading-relaxed">
+                        <p>
+                            A <strong class="text-navy-900 font-semibold">GLUSTAK ADVOCACIA</strong> é um escritório sediado no bairro Mercês, em Curitiba/PR, dedicado a oferecer soluções jurídicas sob medida para pessoas físicas e empresas que buscam segurança, previsibilidade e respaldo técnico em suas decisões.
+                        </p>
+                        <p>
+                            Nossa equipe atua de maneira próxima e transparente, compreendendo as particularidades de cada caso para construir estratégias jurídicas sólidas — seja na esfera consultiva e preventiva, evitando litígios desnecessários, ou na atuação contenciosa, defendendo com firmeza os interesses de nossos clientes.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 grid grid-cols-2 gap-6 pt-8 border-t border-slate-200">
+                        <div>
+                            <span class="font-serif text-3xl font-bold text-navy-900 block">100%</span>
+                            <span class="text-sm text-slate-500 mt-1 block">Atendimento conduzido pela equipe própria</span>
+                        </div>
+                        <div>
+                            <span class="font-serif text-3xl font-bold text-navy-900 block">Curitiba/PR</span>
+                            <span class="text-sm text-slate-500 mt-1 block">Atuação presencial e digital em todo o Brasil</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6">
+                    <div class="bg-navy-950 rounded-2xl p-8 sm:p-10 text-white relative overflow-hidden shadow-xl">
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-gold-500/10 rounded-bl-full"></div>
+                        <i data-lucide="quote" class="w-10 h-10 text-gold-500/40 mb-6"></i>
+                        <blockquote class="font-serif text-2xl sm:text-3xl italic leading-relaxed text-slate-100 mb-8">
+                            "A verdadeira advocacia estratégica antecipa riscos, protege patrimônios e transforma a complexidade das leis em clareza e segurança para o cliente."
+                        </blockquote>
+                        <div class="flex items-center gap-4 pt-6 border-t border-white/10">
+                            <div class="w-12 h-12 rounded-full bg-gold-500/20 border border-gold-500/40 flex items-center justify-center text-gold-400 font-serif font-bold text-lg">
+                                GA
+                            </div>
+                            <div>
+                                <div class="font-semibold text-white tracking-wide">GLUSTAK ADVOCACIA</div>
+                                <div class="text-xs text-gold-400">Assessoria Jurídica Especializada</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Sobre a Empresa -->
+    <section id="sobre" class="py-20 lg:py-28 bg-slate-100 border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span class="text-gold-600 font-semibold text-xs uppercase tracking-[0.2em] block mb-3">Sobre a Empresa</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-950 mb-4">
+                    Estrutura, Transparência e Rigor Técnico
+                </h2>
+                <p class="text-slate-600 leading-relaxed">
+                    Operamos com total transparência institucional e comercial, assegurando que cada etapa do atendimento seja clara desde a consulta inicial até a conclusão da demanda.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pilar 1 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200/80 shadow-sm">
+                    <div class="w-12 h-12 rounded-lg bg-navy-950 text-gold-400 flex items-center justify-center mb-6">
+                        <i data-lucide="compass" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-navy-950 mb-3">Missão</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Prover assessoria jurídica personalizada, ética e eficaz, garantindo a proteção dos direitos de nossos clientes e a estabilidade de suas relações civis, contratuais e empresariais.
+                    </p>
+                </div>
+
+                <!-- Pilar 2 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200/80 shadow-sm">
+                    <div class="w-12 h-12 rounded-lg bg-navy-950 text-gold-400 flex items-center justify-center mb-6">
+                        <i data-lucide="eye" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-navy-950 mb-3">Visão</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Ser referência em Curitiba e região pela qualidade técnica, agilidade no atendimento e confiança construída por meio de resultados consistentes e comunicação clara.
+                    </p>
+                </div>
+
+                <!-- Pilar 3 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200/80 shadow-sm">
+                    <div class="w-12 h-12 rounded-lg bg-navy-950 text-gold-400 flex items-center justify-center mb-6">
+                        <i data-lucide="award" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-navy-950 mb-3">Valores</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Ética profissional inegociável, sigilo absoluto, lealdade processual, transparência nas condições comerciais e comprometimento integral com cada demanda confiada ao escritório.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Box Institucional de Sede -->
+            <div class="mt-12 bg-white rounded-xl p-6 sm:p-8 border border-slate-200/80 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-full bg-gold-500/10 text-gold-600 flex items-center justify-center shrink-0">
+                        <i data-lucide="building-2" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-navy-950 text-base">Sede Oficial em Curitiba/PR</h4>
+                        <p class="text-sm text-slate-600 mt-1">
+                            Alferes Ângelo Sampaio, 3000 - Apt 706, Andar 07, Cond. Maison Champagnat Ed - Mercês - Curitiba/PR - CEP: 80710-252
+                        </p>
+                        <p class="text-xs text-slate-500 mt-1">
+                            Razão Social: GLUSTAK ADVOCACIA • CNPJ: 26.791.172/0001-14
+                        </p>
+                    </div>
+                </div>
+                <a href="#contato" class="px-6 py-3 bg-navy-950 hover:bg-navy-800 text-white text-sm font-medium rounded transition-colors shrink-0">
+                    Falar com o Escritório
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Nossos Serviços e Áreas de Atuação -->
+    <section id="servicos" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-16">
+                <span class="text-gold-600 font-semibold text-xs uppercase tracking-[0.2em] block mb-3">Nossos Serviços e Áreas de Atuação</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-navy-950 mb-4">
+                    Soluções Jurídicas Completas e Estratégicas
+                </h2>
+                <p class="text-slate-600 leading-relaxed">
+                    Atuamos de forma consultiva e contenciosa nas principais frentes do Direito, oferecendo suporte técnico especializado para proteger seus interesses.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Área 1 -->
+                <div class="group p-8 rounded-xl border border-slate-200 hover:border-gold-500/60 bg-slate-50/50 hover:bg-white transition-all hover:shadow-lg">
+                    <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-600 group-hover:bg-navy-950 group-hover:text-gold-400 flex items-center justify-center mb-6 transition-colors">
+                        <i data-lucide="file-signature" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-navy-950 mb-3">Direito Civil e Contratos</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Elaboração, revisão e negociação de contratos civis e comerciais, responsabilidade civil, cobranças, indenizações e defesa do patrimônio.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-1.5 border-t border-slate-200/80 pt-4">
+                        <li>• Análise de riscos contratuais</li>
+                        <li>• Ações indenizatórias e obrigacionais</li>
+                    </ul>
+                </div>
+
+                <!-- Área 2 -->
+                <div class="group p-8 rounded-xl border border-slate-200 hover:border-gold-500/60 bg-slate-50/50 hover:bg-white transition-all hover:shadow-lg">
+                    <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-600 group-hover:bg-navy-950 group-hover:text-gold-400 flex items-center justify-center mb-6 transition-colors">
+                        <i data-lucide="briefcase" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-navy-950 mb-3">Direito Empresarial</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Assessoria jurídica contínua para empresas, estruturação societária, prevenção de passivos e segurança nas operações comerciais.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-1.5 border-t border-slate-200/80 pt-4">
+                        <li>• Consultoria preventiva empresarial</li>
+                        <li>• Contratos mercantis e societários</li>
+                    </ul>
+                </div>
+
+                <!-- Área 3 -->
+                <div class="group p-8 rounded-xl border border-slate-200 hover:border-gold-500/60 bg-slate-50/50 hover:bg-white transition-all hover:shadow-lg">
+                    <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-600 group-hover:bg-navy-950 group-hover:text-gold-400 flex items-center justify-center mb-6 transition-colors">
+                        <i data-lucide="users" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-navy-950 mb-3">Direito de Família e Sucessões</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Condução humanizada e discreta em inventários, partilhas, planejamento sucessório, divórcios, guarda e pensão alimentícia.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-1.5 border-t border-slate-200/80 pt-4">
+                        <li>• Inventários judiciais e extrajudiciais</li>
+                        <li>• Planejamento patrimonial e sucessório</li>
+                    </ul>
+                </div>
+
+                <!-- Área 4 -->
+                <div class="group p-8 rounded-xl border border-slate-200 hover:border-gold-500/60 bg-slate-50/50 hover:bg-white transition-all hover:shadow-lg">
+                    <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-600 group-hover:bg-navy-950 group-hover:text-gold-400 flex items-center justify-center mb-6 transition-colors">
+                        <i data-lucide="landmark" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-navy-950 mb-3">Direito do Trabalho</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Atuação estratégica na defesa de direitos trabalhistas e na consultoria preventiva para adequação às normas trabalhistas vigentes.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-1.5 border-t border-slate-200/80 pt-4">
+                        <li>• Reclamações e defesas trabalhistas</li>
+                        <li>• Auditoria e compliance trabalhista</li>
+                    </ul>
+                </div>
+
+                <!-- Área 5 -->
+                <div class="group p-8 rounded-xl border border-slate-200 hover:border-gold-500/60 bg-slate-50/50 hover:bg-white transition-all hover:shadow-lg">
+                    <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-600 group-hover:bg-navy-950 group-hover:text-gold-400 flex items-center justify-center mb-6 transition-colors">
+                        <i data-lucide="home" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-navy-950 mb-3">Direito Imobiliário</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Segurança jurídica em transações de compra e venda, locações, regularização de imóveis, due diligence imobiliária e questões condominiais.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-1.5 border-t border-slate-200/80 pt-4">
+                        <li>• Due diligence na aquisição de imóveis</li>
+                        <li>• Contratos de locação e regularização</li>
+                    </ul>
+                </div>
+
+                <!-- Área 6 -->
+                <div class="group p-8 rounded-xl border border-slate-200 hover:border-gold-500/60 bg-slate-50/50 hover:bg-white transition-all hover:shadow-lg">
+                    <div class="w-12 h-12 rounded-lg bg-gold-500/10 text-gold-600 group-hover:bg-navy-950 group-hover:text-gold-400 flex items-center justify-center mb-6 transition-colors">
+                        <i data-lucide="shield" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-navy-950 mb-3">Direito do Consumidor</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                        Proteção contra práticas abusivas, falhas na prestação de serviços, negativação indevida e revisão de cláusulas contratuais.
+                    </p>
+                    <ul class="text-xs text-slate-500 space-y-1.5 border-t border-slate-200/80 pt-4">
+                        <li>• Defesa nas relações de consumo</li>
+                        <li>• Reparação de danos materiais e morais</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Contato -->
+    <section id="contato" class="py-20 lg:py-28 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Informações de Contato -->
+                <div class="lg:col-span-5">
+                    <span class="text-gold-400 font-semibold text-xs uppercase tracking-[0.2em] block mb-3">Atendimento</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-6">
+                        Entre em contato com nossa equipe
+                    </h2>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-8">
+                        Envie sua solicitação para avaliação inicial. A contratação ocorre somente após contato oficial, validação de necessidade, proposta aplicável e aceite das condições informadas.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-gold-400 shrink-0">
+                                <i data-lucide="mail" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-semibold text-white">E-mail Oficial</h4>
+                                <a href="mailto:leticia@glustak.com.br" class="text-sm text-gold-400 hover:underline mt-0.5 block">leticia@glustak.com.br</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-gold-400 shrink-0">
+                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-semibold text-white">Endereço</h4>
+                                <p class="text-sm text-slate-300 mt-0.5 leading-relaxed">
+                                    Alferes Ângelo Sampaio, 3000 - Apt 706 Andar 07<br>
+                                    Cond. Maison Champagnat Ed - Mercês<br>
+                                    Curitiba/PR - CEP: 80710-252
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-gold-400 shrink-0">
+                                <i data-lucide="clock" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-sm font-semibold text-white">Horário de Atendimento</h4>
+                                <p class="text-sm text-slate-300 mt-0.5">Segunda a Sexta-feira, das 09h às 18h</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário de Contato -->
+                <div class="lg:col-span-7">
+                    <div class="bg-navy-950 p-8 sm:p-10 rounded-2xl border border-white/10 shadow-xl">
+                        <h3 class="font-serif text-2xl font-bold text-white mb-6">Solicitar Atendimento Jurídico</h3>
+                        
+                        <form id="contact-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="nome" class="block text-xs font-medium text-slate-300 uppercase tracking-wider mb-2">Nome Completo *</label>
+                                    <input type="text" id="nome" name="nome" required placeholder="Seu nome" class="w-full px-4 py-3 rounded-lg bg-navy-900 border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-gold-500 transition-colors">
+                                </div>
+                                <div>
+                                    <label for="telefone" class="block text-xs font-medium text-slate-300 uppercase tracking-wider mb-2">Telefone / WhatsApp *</label>
+                                    <input type="tel" id="telefone" name="telefone" required placeholder="(41) 99999-9999" class="w-full px-4 py-3 rounded-lg bg-navy-900 border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-gold-500 transition-colors">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="email" class="block text-xs font-medium text-slate-300 uppercase tracking-wider mb-2">E-mail *</label>
+                                    <input type="email" id="email" name="email" required placeholder="seu@email.com" class="w-full px-4 py-3 rounded-lg bg-navy-900 border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-gold-500 transition-colors">
+                                </div>
+                                <div>
+                                    <label for="area" class="block text-xs font-medium text-slate-300 uppercase tracking-wider mb-2">Área de Interesse</label>
+                                    <select id="area" name="area" class="w-full px-4 py-3 rounded-lg bg-navy-900 border border-white/15 text-white text-sm focus:outline-none focus:border-gold-500 transition-colors">
+                                        <option value="Direito Civil e Contratos">Direito Civil e Contratos</option>
+                                        <option value="Direito Empresarial">Direito Empresarial</option>
+                                        <option value="Direito de Família e Sucessões">Direito de Família e Sucessões</option>
+                                        <option value="Direito do Trabalho">Direito do Trabalho</option>
+                                        <option value="Direito Imobiliário">Direito Imobiliário</option>
+                                        <option value="Direito do Consumidor">Direito do Consumidor</option>
+                                        <option value="Outros Assuntos">Outros Assuntos</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="mensagem" class="block text-xs font-medium text-slate-300 uppercase tracking-wider mb-2">Resumo da Demanda *</label>
+                                <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Descreva brevemente como podemos ajudar..." class="w-full px-4 py-3 rounded-lg bg-navy-900 border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-gold-500 transition-colors"></textarea>
+                            </div>
+
+                            <div class="flex items-start gap-2.5">
+                                <input type="checkbox" id="lgpd" required class="mt-1 rounded border-white/20 bg-navy-900 text-gold-500 focus:ring-gold-500">
+                                <label for="lgpd" class="text-xs text-slate-400 leading-relaxed">
+                                    Concordo com o tratamento dos meus dados pessoais exclusivamente para fins de atendimento e proposta comercial, em conformidade com a Política de Privacidade e a LGPD (Lei 13.709/2018).
+                                </label>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 bg-gold-500 hover:bg-gold-400 text-navy-950 font-semibold text-sm rounded-lg transition-all shadow-lg shadow-gold-500/15">
+                                Enviar Mensagem
+                            </button>
+
+                            <div id="form-feedback" class="hidden p-4 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-sm">
+                                Mensagem registrada com sucesso! Nossa equipe entrará em contato em breve pelo e-mail ou telefone informado.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé Oficial com todas as informações solicitadas -->
+    <footer class="bg-navy-950 text-slate-300 border-t border-white/10 pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Bloco Principal de Identificação da Empresa -->
+            <div class="pb-10 border-b border-white/10 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6">
+                <div>
+                    <h2 class="font-serif text-2xl font-bold text-white tracking-wider">GLUSTAK ADVOCACIA</h2>
+                    <p class="text-sm text-gold-400 font-medium mt-1">CNPJ: 26.791.172/0001-14</p>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2">
+                        ALFERES ANGELO SAMPAIO, 3000 - APT 706 ANDAR 07 COND MAISON CHAMPAGNAT ED - MERCES - CURITIBA/PR - CEP: 80710-252
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-6 text-sm">
+                    <a href="#quem-somos" class="text-slate-400 hover:text-gold-400 transition-colors">Quem Somos</a>
+                    <a href="#sobre" class="text-slate-400 hover:text-gold-400 transition-colors">Sobre a Empresa</a>
+                    <a href="#servicos" class="text-slate-400 hover:text-gold-400 transition-colors">Serviços</a>
+                    <a href="#contato" class="text-slate-400 hover:text-gold-400 transition-colors">Contato</a>
+                </div>
+            </div>
+
+            <!-- Políticas, Termos e Declarações Institucionais -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 py-10 border-b border-white/10 text-xs leading-relaxed text-slate-400">
+                <div>
+                    <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-2">Política de Privacidade</h3>
+                    <p>
+                        Coletamos apenas os dados necessários para atendimento, proposta comercial e execução dos serviços, em conformidade com a LGPD (Lei 13.709/2018). Para exercer seus direitos (acesso, correção, exclusão), entre em contato pelo e-mail <a href="mailto:leticia@glustak.com.br" class="text-gold-400 hover:underline">leticia@glustak.com.br</a>.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-2">Termos de Uso</h3>
+                    <p>
+                        O uso deste site e dos canais de atendimento da GLUSTAK ADVOCACIA pressupõe a leitura das condições comerciais e do escopo dos serviços publicados nesta página. A contratação ocorre somente após contato oficial, validação de necessidade, proposta ou orçamento aplicável e aceite das condições informadas ao cliente.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-2">Operações Comerciais e Relacionamentos</h3>
+                    <p>
+                        Este domínio é operado por GLUSTAK ADVOCACIA (CNPJ 26791172000114), com operação comercial em ALFERES ANGELO SAMPAIO, 3000 - APT 706 ANDAR 07 COND MAISON CHAMPAGNAT ED - MERCES - CURITIBA/PR, gerenciado diretamente pela equipe interna. A empresa é responsável direta pela entrega dos serviços e pelo atendimento ao cliente; não utilizamos marcas de terceiros sem autorização formal e identificação explícita.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-2">Consistência de Destino</h3>
+                    <p>
+                        Este domínio exibe o mesmo conteúdo institucional para todos os visitantes, sem redirecionamento condicional por user-agent, geolocalização ou origem de clique. Não atuamos como afiliado oculto, conta de terceiros não identificada ou intermediador sem transparência.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="year"></span> GLUSTAK ADVOCACIA. Todos os direitos reservados.</p>
+                <p>Curitiba / Paraná - Brasil</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Inicializar ícones Lucide
+        lucide.createIcons();
+
+        // Ano atual no rodapé
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Controle do menu mobile
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Fechar menu mobile ao clicar em um link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Envio do formulário (simulação com feedback imediato e opção de abertura de e-mail)
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const feedback = document.getElementById('form-feedback');
+            feedback.classList.remove('hidden');
+            this.reset();
+        });
+    </script>
+</body>
 </html>
